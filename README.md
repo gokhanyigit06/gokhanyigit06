@@ -1,0 +1,29 @@
+<img src="assets/banner.svg" alt="Gökhan Yiğit — AI systems, software, games" width="100%">
+
+I build working systems: custom LLMs, web platforms, hotel and restaurant software, and games.
+Every project here is made together with **Ares**, my AI partner built on Claude, with long-term memory, specialised agents and one rule: nothing is called done until it is measured.
+
+*Türkçe:* Yapay zekâ sistemleri, web platformları ve oyunlar geliştiriyorum. Ankara'dan, Ares'le birlikte.
+
+### Selected work
+
+| Project | What it is | |
+|---|---|---|
+| **Cannonfall** | Turn-based 1v1 naval duel · Unity, C#, .NET server | [App Store ↗](https://cannonfall.io) |
+| **QRDine** | QR menu platform for restaurants, with an AI menu assistant | [qrdine.com.tr ↗](https://qrdine.com.tr) |
+| **Fried Meister** | Website, content panel and table QR menus for a 30-branch chain | [friedmeister.com ↗](https://friedmeister.com) |
+| **Acity AVM** | Website and content system for a 290+ store shopping mall | [acity.com.tr ↗](https://acity.com.tr) |
+| **Alpfine** | 15-language hotel site with live-priced booking, plus a micro PMS | [alpfineotel.com ↗](https://alpfineotel.com) |
+| **Self-play coder** | A small code model that writes its own tasks and learns from a verifier: 46% → 64% on a fixed 300-task exam | private |
+
+### Own models
+
+Fine-tuning and running open models (LoRA / RL), local inference on Apple silicon with MLX, and building on Claude, GPT and Gemini with MCP tools.
+
+### Stack
+
+`TypeScript` `Next.js` `React` `Node.js` · `Python` `PyTorch` `MLX` `Claude API` `MCP` · `Unity` `C#` `.NET` · `Docker` `Coolify` `Cloudflare R2` `Firebase`
+
+---
+
+<sub>Most of my work is client work and lives in private repositories. Ask and I'll walk you through it.</sub>
