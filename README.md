@@ -1,9 +1,15 @@
 <img src="assets/banner.svg" alt="Gökhan Yiğit — AI systems, software, games" width="100%">
 
-I build working systems: custom LLMs, web platforms, hotel and restaurant software, and games.
+I build the systems that run companies: internal operations platforms for agencies and teams, performance advertising on Meta, Google and TikTok, and custom AI.
 Every project here is made together with **Ares**, my AI partner built on Claude, with long-term memory, specialised agents and one rule: nothing is called done until it is measured.
 
-*Türkçe:* Yapay zekâ sistemleri, web platformları ve oyunlar geliştiriyorum. Ankara'dan, Ares'le birlikte.
+*Türkçe:* Şirketleri yürüten sistemleri kuruyorum: iç operasyon, reklam ve yapay zekâ. Ankara'dan, Ares'le birlikte.
+
+### What I do
+
+- **Internal systems** — jobs, approvals, multi-brand content plans, client sign-off and files in one place, on your own server. In daily use at a creative agency.
+- **Performance advertising** — Meta, Google Ads and TikTok for brands, and white-label for agencies. Messages, calls and sales, read daily and reported weekly.
+- **Custom AI** — assistants on Claude, GPT and Gemini, and fine-tuned open models.
 
 ### Selected work
 
