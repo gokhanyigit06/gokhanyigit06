@@ -9,7 +9,7 @@ Every project here is made together with **Ares**, my AI partner built on Claude
 
 | Project | What it is | |
 |---|---|---|
-| **Cannonfall** | Turn-based 1v1 naval duel · Unity, C#, .NET server | [App Store ↗](https://cannonfall.io) |
+| **Cannonfall** | Turn-based 1v1 naval duel · Unity, C#, .NET server | [cannonfall.io ↗](https://cannonfall.io) |
 | **QRDine** | QR menu platform for restaurants, with an AI menu assistant | [qrdine.com.tr ↗](https://qrdine.com.tr) |
 | **Fried Meister** | Website, content panel and table QR menus for a 30-branch chain | [friedmeister.com ↗](https://friedmeister.com) |
 | **Acity AVM** | Website and content system for a 290+ store shopping mall | [acity.com.tr ↗](https://acity.com.tr) |
