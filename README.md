@@ -26,6 +26,8 @@ Every project here is made together with **Ares**, my AI partner built on Claude
 
 Fine-tuning and running open models (LoRA / RL), local inference on Apple silicon with MLX, and building on Claude, GPT and Gemini with MCP tools.
 
+Ares' long-term memory runs on a search engine I built: multilingual embeddings + SQLite full-text search, fused and served to the agent as an MCP tool, fully local.
+
 ### Stack
 
 `TypeScript` `Next.js` `React` `Node.js` · `Python` `PyTorch` `MLX` `Claude API` `MCP` · `Unity` `C#` `.NET` · `Docker` `Coolify` `Cloudflare R2` `Firebase`
